@@ -17,8 +17,8 @@ function HomepageHeader() {
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className={styles.buttons}>
-          <Link className="button button--secondary button--lg" to="/intro">
-            Go to Documentation
+          <Link className="button button--secondary button--lg" href="https://tori-nyan.github.io/VPMRepo/">
+            Add To Creator Companion / ALCOM
           </Link>
         </div>
       </div>
