@@ -23,12 +23,12 @@ const config = {
   url: 'https://tori-nyan.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/Public-Tools/',
+  baseUrl: '/Public-Tools-Docs/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'Tori-Nyan', // Usually your GitHub org/user name.
-  projectName: 'Public-Tools', // Usually your repo name.
+  projectName: 'Public-Tools-Docs', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
