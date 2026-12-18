@@ -29,7 +29,7 @@ function HomepageHeader() {
 export default function Home() {
   //const {siteConfig} = useDocusaurusContext();
   return (
-    <Layout title={`Hello from Torinyan`} description="Torinyan Public Toold documentation pages">
+    <Layout title={`Hello from Torinyan`} description="Torinyan Public Tools documentation pages">
       <HomepageHeader />
       <main>
         <section>
